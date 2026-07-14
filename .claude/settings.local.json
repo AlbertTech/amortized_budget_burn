@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(winget install --id GitHub.cli)",
+      "PowerShell(gh auth login --hostname github.com --git-protocol https --web)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth status)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" --version)",
+      "PowerShell(winget install --id Git.Git -e --source winget)",
+      "PowerShell($env:Path += \";C:\\\\Program Files\\\\Git\\\\bin\"; git --version)",
+      "PowerShell($env:Path += \";C:\\\\Program Files\\\\Git\\\\bin\"; git config --global user.name; git config --global user.email)"
+    ]
+  }
+}
